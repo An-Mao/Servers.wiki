@@ -1,5 +1,7 @@
 **Be sure to pay attention to the Json format, the wrong format will not start.**
 
+**If you don't want to send any message, set this to empty ("")**
+
 ## Player Group
 ```
 //Group files should be located under “PlayerGroup”.
@@ -46,7 +48,9 @@ group_a**.json**
   "clearName": false,//Cleaning up creatures with customized names (nametags)
   "LimitClearMsg": "clear.entity.limit",
   "msg": {
-    "0": "clear.entity.done",
+    //The key in front is the time, which can be any number. If the time is set, the message will be sent when it arrives, 
+    //and "0" is the message after the cleanup is completed.
+    "0": "clear.entity.done",//Supports a $clear.count variable to return the number of clears
     "1": "clear.normal.1",
     "2": "clear.normal.2",
     "3": "clear.normal.3",
